@@ -2,7 +2,7 @@
 
 # Hide News
 
-A browser extension that hides Hacker News stories about AI/LLMs. More details and a video demo are available [here](https://www.nobodywho.ai/lab/hidenews/).
+A browser extension that hides Hacker News stories about AI/LLMs. A video demo can be watched [here](https://www.nobodywho.ai/lab/hidenews/).
 
 Uses the [Laya](https://huggingface.co/convaiinnovations/laya) decision model running inside the extension in WebAssembly thanks [NobodyWho](https://github.com/nobodywho-ooo/nobodywho) inference engine.
 
